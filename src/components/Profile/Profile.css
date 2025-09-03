@@ -1,0 +1,260 @@
+/* --- Styles for Profile Page --- */
+
+.profile-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+.profile-header {
+  position: relative;
+  text-align: center;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+.edit-profile-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: transparent;
+    border: 1px solid #d1d5db;
+    color: #374151;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.875rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+.edit-profile-btn:hover {
+    background-color: #f3f4f6;
+}
+.edit-profile-btn .btn-icon {
+    width: 1rem;
+    height: 1rem;
+}
+
+
+.profile-page-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  object-fit: cover;
+}
+
+.profile-name {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin: 0;
+}
+
+.profile-email {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+.profile-details-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    text-align: center;
+}
+
+.detail-label {
+    font-size: 0.875rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.detail-value {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.profile-bio-section {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.profile-bio {
+    color: #374151;
+    line-height: 1.6;
+    margin: 0;
+    display: block;
+}
+
+.profile-section {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 2rem;
+}
+
+.profile-section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+}
+
+.no-sports-message {
+    color: #6b7280;
+    background-color: #f9fafb;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+}
+
+.sports-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sport-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+.sport-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.sport-name {
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.skill-level-badge {
+  background-color: #e0e7ff;
+  color: #3730a3;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.625rem;
+  border-radius: 9999px;
+}
+
+.sport-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6b7280;
+  padding: 0.5rem;
+  transition: color 0.2s;
+}
+.icon-btn:hover {
+  color: #1f2937;
+}
+.icon-btn.danger:hover {
+  color: #dc2626;
+}
+
+.logout-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    justify-content: center;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ef4444;
+    color: #ef4444;
+    background-color: transparent;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+.logout-btn:hover {
+    background-color: #ef4444;
+    color: white;
+}
+.logout-btn .btn-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+/* Responsive adjustments for larger screens */
+@media (min-width: 768px) {
+    .profile-content-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* Two columns on desktop */
+        align-items: start;
+        gap: 2rem;
+    }
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 640px) {
+    .profile-container {
+        padding: 1.5rem;
+    }
+
+    .profile-header {
+        padding-bottom: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .edit-profile-btn {
+        position: static;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        margin-top: 1rem;
+    }
+
+    .profile-page-avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile-name {
+        font-size: 1.75rem;
+    }
+
+    .profile-details-section {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .profile-content-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
